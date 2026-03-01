@@ -1,0 +1,6 @@
+test@gmail.com
+hello@yahoo.com
+user@fakefakedomain99999.xyz
+nobody@example.com
+invalid-email
+test@
